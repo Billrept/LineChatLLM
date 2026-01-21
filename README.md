@@ -11,7 +11,7 @@ This project contains scripts to fine-tune the Typhoon 2 (Llama 3.2 based) model
    *Note: Requires `mlx` and `mlx-lm`.*
 
 2. Prepare Data:
-   Place your chat history file as `chat_history.txt` (not included for privacy) or provide `train_data.jsonl` in the `data/` directory.
+   Place your chat history file as `chat_history.txt` (You can export from your LINE application PC/MAC) or provide `train_data.jsonl` in the `data/` directory.
    
    Run the parser:
    ```bash
