@@ -1,4 +1,4 @@
-# MacLLM: Typhoon 2 Fine-tuning
+# Typhoon 2 Fine-tuning
 
 This project contains scripts to fine-tune the Typhoon 2 (Llama 3.2 based) model for Thai chat using LoRA and MLX.
 
