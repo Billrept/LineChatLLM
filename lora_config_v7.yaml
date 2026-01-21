@@ -1,0 +1,31 @@
+# LoRA Fine-tuning Configuration
+# Model path
+model: "typhoon-ai/llama3.2-typhoon2-3b-mlx-4bit"
+
+# LoRA specific configuration
+lora_parameters:
+  rank: 32
+  alpha: 64.0
+  dropout: 0.05
+  scale: 2.0
+
+# Training parameters
+batch_size: 1
+grad_accumulation_steps: 8
+iters: 2000
+learning_rate: 5.0e-6
+num_layers: 16
+
+# Evaluation and saving
+val_batches: 25
+steps_per_report: 10
+steps_per_eval: 250
+save_every: 500
+
+# Data settings
+max_seq_length: 3000
+data: "./data"
+train_filename: "train_cleaned.jsonl"
+valid_filename: "valid_cleaned.jsonl"
+adapter_path: "./adapters_v7" 
+train: true

@@ -1,0 +1,30 @@
+# LoRA Fine-tuning Configuration for Typhoon MLX
+# Model: typhoon-ai/llama3.2-typhoon2-3b-mlx-4bit
+
+# Model path
+model: "typhoon-ai/llama3.2-typhoon2-3b-mlx-4bit"
+
+# LoRA specific configuration
+lora_parameters:
+  rank: 8
+  alpha: 16.0
+  dropout: 0.0
+  scale: 2.0
+
+# Training parameters
+batch_size: 4
+iters: 1000
+learning_rate: 1.0e-5
+num_layers: 16
+
+# Evaluation and saving
+val_batches: 25
+steps_per_report: 10
+steps_per_eval: 200
+save_every: 500
+
+# Data settings
+max_seq_length: 2048
+data: "./data"
+adapter_path: "./adapters"
+train: true

@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+.DS_Store
+.vscode/
+*.code-workspace
+
+# Data & Privacy
+chat_history.txt
+train_data.jsonl
+data/
+outputs/
+
+# Models & Adapters
+adapters*/
+
+# Detailed configs with personal paths (historical)
+lora_config_v2.yaml
+lora_config_v3.yaml
+lora_config_v4.yaml
+lora_config_v5.yaml
+lora_config_v6.yaml
